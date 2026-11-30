@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "revision": 8,
-  "date": "2026-11-29 13:33:33",
-  "apk": { "versionCode": 6766, "path": "apk/6766.apk", "size": 25079705, "sha256": "0b0dc550e2699033eff8a49f8ed57d900c13afd91200dfb841e6b99d39fc7182" },
+  "revision": 9,
+  "date": "2026-11-30 11:54:21",
+  "apk": { "versionCode": 6767, "path": "apk/6767.apk", "size": 25090921, "sha256": "384f8164d87abfaf03624fa005f7c9f7db982ebdab3f67997fae75730b84825a" },
   "files": [
     { "p": "Data/Custom/Bow/BowDemon.bmd", "s": 94250, "h": "df977ad3160d1d60592ae0844661178389a7f8b391fe9bd947a10aea30cfabfa", "z": 52719 },
     { "p": "Data/Custom/Bow/BowDemonZANCLAIR.ozt", "s": 1048624, "h": "26ae6f050416a9af010894c0575c66e866fc9dc219936d9bc20d5c7be599a83e", "z": 172510 },
