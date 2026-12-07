@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "revision": 13,
-  "date": "2026-12-06 18:24:21",
-  "apk": { "versionCode": 6773, "path": "apk/6773.apk", "size": 25057693, "sha256": "b79bd817c7d3f51f10700360d4f09d021acf59c507f8fdf3410d9208148d456d" },
+  "revision": 14,
+  "date": "2026-12-07 14:17:08",
+  "apk": { "versionCode": 6774, "path": "apk/6774.apk", "size": 25110297, "sha256": "f6f968da0c539d31548d8f7b3a2947efe4d452507d3a1912c0b61d42b9509d0c" },
   "files": [
     { "p": "Data/Custom/Bow/BowDemon.bmd", "s": 94250, "h": "df977ad3160d1d60592ae0844661178389a7f8b391fe9bd947a10aea30cfabfa", "z": 52719 },
     { "p": "Data/Custom/Bow/BowDemonZANCLAIR.ozt", "s": 1048624, "h": "26ae6f050416a9af010894c0575c66e866fc9dc219936d9bc20d5c7be599a83e", "z": 172510 },
@@ -764,6 +764,7 @@
     { "p": "Data/Interface/lock_03.OZJ", "s": 6230, "h": "96975d08bedfadb4e8973874aa8d9cb7f57f10d89baa881b5e6b9aa42d02e819", "z": 4845 },
     { "p": "Data/Interface/lock_04.OZJ", "s": 6351, "h": "35cd05b83e1f4c8f427f49c999b4c153384fd12093f8770c1a5a7a120e8f1ef3", "z": 4968 },
     { "p": "Data/Interface/loding_cancel_b_all.OZT", "s": 19488, "h": "a38cdc5694182a2adb2dc5402c0dec93ef7ecb68166e625718baebd08f869407", "z": 5639 },
+    { "p": "Data/Interface/loding_register_b_all.ozt", "s": 19488, "h": "24755f38a0a2522451532eac8a4fcad420f526a7201aa05c4e5624b54245817a", "z": 12596 },
     { "p": "Data/Interface/login_back.OZT", "s": 322468, "h": "0efd9f3a5ade34662e3dc5d4255753543ffe68b8e3a773a9d7fb5fa29e84ec36", "z": 80370 },
     { "p": "Data/Interface/login_me.OZT", "s": 14400, "h": "be848dcea17320736b258f28b2bed325b9a59734f048219fc70c4c66563ed3e4", "z": 2453 },
     { "p": "Data/Interface/lo_121518.OZT", "s": 156, "h": "6c8d44c6f20c91f4c1180fd2aaffcad1d908bf8982490310ced6abd78eb01f63", "z": 72 },
@@ -15311,7 +15312,7 @@
     { "p": "Lua/System/ScriptCore.enc", "s": 4875, "h": "2da3ee72dacd77b2a6874570e643e1e2c9ad423a2eda4624841c0bb1a450b285", "z": 3020 },
     { "p": "Lua/System/ScriptDefines.enc", "s": 2228, "h": "9222def07bbc682781f2834db60d563846e04a99a0512446d0560082bce88f72", "z": 1988 },
     { "p": "Lua/WindowName.enc", "s": 1009, "h": "5ea0a95bb1f0bc8f7289ec60c7a98a42905386702c763f772e728c0eca7b76c4", "z": 1011 },
-    { "p": "Mu.Info", "s": 290208, "h": "ecdb897fbcd15b8d366cb89cde0d405c31c94c9bb072d5aa285872736a510b26", "z": 61517 }
+    { "p": "Mu.Info", "s": 298444, "h": "d3f3c05b7f3a44a64cb035f24675f4e42dc5383fc0f68062c1186f39b15e864d", "z": 63822 }
   ],
   "deleted": []
 }
