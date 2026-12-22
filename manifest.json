@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "revision": 7,
-  "date": "2026-12-22 10:22:15",
-  "apk": { "versionCode": 6786, "path": "apk/6786.apk", "size": 25344625, "sha256": "b5ae9bcd9d9dc4cb3724642ecfef47200730f9e2c78a156eb448469484174a0c" },
+  "revision": 9,
+  "date": "2026-12-22 17:26:04",
+  "apk": { "versionCode": 6793, "path": "apk/6793.apk", "size": 25319333, "sha256": "e8ed3150ff7cd57b7a7e267bdbea35edbed3f05a00b057c3c7187611e769c365" },
   "files": [
     { "p": "Data/Custom/Bow/BowDemon.bmd", "s": 94250, "h": "df977ad3160d1d60592ae0844661178389a7f8b391fe9bd947a10aea30cfabfa", "z": 52719 },
     { "p": "Data/Custom/Bow/BowDemonZANCLAIR.ozt", "s": 1048624, "h": "26ae6f050416a9af010894c0575c66e866fc9dc219936d9bc20d5c7be599a83e", "z": 172510 },
@@ -2598,7 +2598,7 @@
     { "p": "Data/Local/Eng/Minimap/Minimap_World82_eng.bmd", "s": 11649, "h": "c49e7dbd1ed46975c50556d6e0e893f6b5693d8a1dd103a95c461aad630a5b70", "z": 146 },
     { "p": "Data/Local/Eng/Minimap/Minimap_World8_eng.bmd", "s": 11649, "h": "16a6a43d6820357782339de278e585c0853d3354671615b0486d002812f3b52d", "z": 174 },
     { "p": "Data/Local/Eng/Minimap/Minimap_World9_eng.bmd", "s": 11649, "h": "78eb8e33736a3f5534a0e72d97f883708e91a252cce24ffc29f818dc17ee0c3e", "z": 174 },
-    { "p": "Data/Local/Eng/MobileText_Eng.bmd", "s": 1216, "h": "e0cacdc623fd6d1b954f337eeb03afd561dded9d0e52f669ef16c8ad44a059c3", "z": 981 },
+    { "p": "Data/Local/Eng/MobileText_Eng.bmd", "s": 1233, "h": "46406b746215a494056c804592e93c9327dce1700e976e13d46bdbf98812919b", "z": 994 },
     { "p": "Data/Local/Eng/movereq_eng.bmd", "s": 3280, "h": "39f60869c2f9fa3895cd3a3412a8c19a7f7b66618d0d4a28972d8e7c2cd1f6e2", "z": 885 },
     { "p": "Data/Local/Eng/Npcname(eng).txt", "s": 13093, "h": "3e490e6ebfba26cd9464a81ba47d714138bf869765d405bebf3199efe2412ced", "z": 4048 },
     { "p": "Data/Local/Eng/QuestWords_eng.bmd", "s": 273823, "h": "37855b6658a5ed7d101a25c819f2e3030fa5b9413e9ced0d3932a206710008ac", "z": 65264 },
@@ -2672,7 +2672,7 @@
     { "p": "Data/Local/Por/JewelOfHarmonyOption_por.bmd", "s": 5400, "h": "fd6fe61d0d5472613d40c59e65c9ae739c6248f644497023332f5758097128c4", "z": 912 },
     { "p": "Data/Local/Por/JewelOfHarmonySmelt_por.bmd", "s": 557056, "h": "4f2f816cff8a5ddf28dda24b6b4f3e63cb5b2a5072cbd3c6134976688cf74919", "z": 1976 },
     { "p": "Data/Local/Por/MasterSkillTooltip_por.bmd", "s": 315396, "h": "975bc7d1978da3eb72a361bda58fe219e96e8f3f2078ecc761180b04b02f5f26", "z": 10292 },
-    { "p": "Data/Local/Por/MobileText_Por.bmd", "s": 1348, "h": "4ca7d0e0579dd8f66eda2f49923367171f7536ac191f88cbbfdfb43e21ee5b66", "z": 1062 },
+    { "p": "Data/Local/Por/MobileText_Por.bmd", "s": 1371, "h": "36141d987c291d7c8a105d2bb48d11fcf4a9f333de0ea25bf24f57c2c91ab3c4", "z": 1077 },
     { "p": "Data/Local/Por/movereq_por.bmd", "s": 3280, "h": "39f60869c2f9fa3895cd3a3412a8c19a7f7b66618d0d4a28972d8e7c2cd1f6e2", "z": 885 },
     { "p": "Data/Local/Por/Npcname(por).txt", "s": 13093, "h": "a9d1e43a3c4371f04f5f9f3e825ddb92d08bda4cd19ccfefdad2f9e1f2640aec", "z": 4045 },
     { "p": "Data/Local/Por/QuestWords_por.bmd", "s": 273823, "h": "37855b6658a5ed7d101a25c819f2e3030fa5b9413e9ced0d3932a206710008ac", "z": 65264 },
@@ -2736,7 +2736,7 @@
     { "p": "Data/Local/Spn/JewelOfHarmonyOption_spn.bmd", "s": 5400, "h": "5bc57e4304613259041d8cf49a0bafda523a24e016688eaf08c8984467820749", "z": 834 },
     { "p": "Data/Local/Spn/JewelOfHarmonySmelt_spn.bmd", "s": 557056, "h": "79a28aef72a85d0a2b87a61646e33c5f2a2d27ed21108338423ac35e4ea94199", "z": 2063 },
     { "p": "Data/Local/Spn/MasterSkillTooltip_spn.bmd", "s": 315396, "h": "702a92bab2c23b1083b2bb7b78700081dd70c3d119fa8e8c7a606a873e87dd13", "z": 12782 },
-    { "p": "Data/Local/Spn/MobileText_Spn.bmd", "s": 1371, "h": "e53063efa9d5f77e65e19e1f1a9e4a234c066fd5ed172d0bde78ccc59ba4f929", "z": 1069 },
+    { "p": "Data/Local/Spn/MobileText_Spn.bmd", "s": 1391, "h": "1714bda9c3829de042ddbf017e7fe7cace724a9c299fd6d95380238929a38a0c", "z": 1081 },
     { "p": "Data/Local/Spn/movereq_spn.bmd", "s": 3280, "h": "39f60869c2f9fa3895cd3a3412a8c19a7f7b66618d0d4a28972d8e7c2cd1f6e2", "z": 885 },
     { "p": "Data/Local/Spn/Npcname(spn).txt", "s": 13093, "h": "3b30dd3c8c5852540380712fecb0d9fa679e6727664c1558d971805a624fe083", "z": 4044 },
     { "p": "Data/Local/Spn/QuestWords_spn.bmd", "s": 273823, "h": "37855b6658a5ed7d101a25c819f2e3030fa5b9413e9ced0d3932a206710008ac", "z": 65264 },
@@ -15320,7 +15320,7 @@
     { "p": "Lua/System/ScriptCore.enc", "s": 4875, "h": "2da3ee72dacd77b2a6874570e643e1e2c9ad423a2eda4624841c0bb1a450b285", "z": 3020 },
     { "p": "Lua/System/ScriptDefines.enc", "s": 2228, "h": "9222def07bbc682781f2834db60d563846e04a99a0512446d0560082bce88f72", "z": 1988 },
     { "p": "Lua/WindowName.enc", "s": 1009, "h": "5ea0a95bb1f0bc8f7289ec60c7a98a42905386702c763f772e728c0eca7b76c4", "z": 1011 },
-    { "p": "Mu.Info", "s": 323125, "h": "d568bb151065e283a0ab530bcb84e7e3fc5bec3a332e9afdb19bcc374d76c816", "z": 72014 }
+    { "p": "Mu.Info", "s": 323125, "h": "1c334d14e944dc949f2659ec73bb8849ab6550e2568d96a0858ceb85e6b533a4", "z": 72015 }
   ],
   "deleted": []
 }
