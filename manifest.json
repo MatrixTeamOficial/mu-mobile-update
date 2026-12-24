@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "revision": 12,
-  "date": "2026-12-22 18:48:12",
-  "apk": { "versionCode": 6795, "path": "apk/6795.apk", "size": 25324665, "sha256": "1ade0e0eb2ed811e2f63849e966bec89687680be75617e4afbad37eb8d8b03fb" },
+  "revision": 13,
+  "date": "2026-12-24 08:20:25",
+  "apk": { "versionCode": 6796, "path": "apk/6796.apk", "size": 25330641, "sha256": "18dd6594bb47ccd97b298441c10bb116d9c181a123104817cb367e13aa97e654" },
   "files": [
     { "p": "Data/Custom/Bow/BowDemon.bmd", "s": 94250, "h": "df977ad3160d1d60592ae0844661178389a7f8b391fe9bd947a10aea30cfabfa", "z": 52719 },
     { "p": "Data/Custom/Bow/BowDemonZANCLAIR.ozt", "s": 1048624, "h": "26ae6f050416a9af010894c0575c66e866fc9dc219936d9bc20d5c7be599a83e", "z": 172510 },
@@ -15320,7 +15320,7 @@
     { "p": "Lua/System/ScriptCore.enc", "s": 4875, "h": "2da3ee72dacd77b2a6874570e643e1e2c9ad423a2eda4624841c0bb1a450b285", "z": 3020 },
     { "p": "Lua/System/ScriptDefines.enc", "s": 2228, "h": "9222def07bbc682781f2834db60d563846e04a99a0512446d0560082bce88f72", "z": 1988 },
     { "p": "Lua/WindowName.enc", "s": 1009, "h": "5ea0a95bb1f0bc8f7289ec60c7a98a42905386702c763f772e728c0eca7b76c4", "z": 1011 },
-    { "p": "Mu.Info", "s": 323125, "h": "1c334d14e944dc949f2659ec73bb8849ab6550e2568d96a0858ceb85e6b533a4", "z": 72015 }
+    { "p": "Mu.Info", "s": 323125, "h": "4119060264c7a28b2a66277ad17c9cc336c704856065cc3a3b357f2f2055859c", "z": 72002 }
   ],
   "deleted": []
 }
