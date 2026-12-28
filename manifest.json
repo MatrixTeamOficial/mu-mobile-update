@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "revision": 13,
-  "date": "2026-12-24 08:20:25",
-  "apk": { "versionCode": 6796, "path": "apk/6796.apk", "size": 25330641, "sha256": "18dd6594bb47ccd97b298441c10bb116d9c181a123104817cb367e13aa97e654" },
+  "revision": 14,
+  "date": "2026-12-28 17:42:21",
+  "apk": { "versionCode": 6797, "path": "apk/6797.apk", "size": 25379881, "sha256": "2f7f5a30c2177cb1e22e11dcb43abb599d49ae4bdcc997c1ee694c4ee1cb718d" },
   "files": [
     { "p": "Data/Custom/Bow/BowDemon.bmd", "s": 94250, "h": "df977ad3160d1d60592ae0844661178389a7f8b391fe9bd947a10aea30cfabfa", "z": 52719 },
     { "p": "Data/Custom/Bow/BowDemonZANCLAIR.ozt", "s": 1048624, "h": "26ae6f050416a9af010894c0575c66e866fc9dc219936d9bc20d5c7be599a83e", "z": 172510 },
@@ -15317,10 +15317,11 @@
     { "p": "Data/World9/TileRock04.OZJ", "s": 116277, "h": "b53ca315e645aea12b23a8588b670153369de5843cfd2002a2744a312475a6af", "z": 115508 },
     { "p": "Data/World9/TileWater01.OZJ", "s": 60279, "h": "ebee568613c52d0612407c7d76787431a879be4969033e75d0e3243b3d7eaf7f", "z": 59452 },
     { "p": "Data/World9/TileWood01.OZJ", "s": 36888, "h": "0d03162e61d33def3196423d75e60fafc236abeb5a5ba1b2b9aee433a087ed80", "z": 36142 },
-    { "p": "Lua/System/ScriptCore.enc", "s": 4875, "h": "2da3ee72dacd77b2a6874570e643e1e2c9ad423a2eda4624841c0bb1a450b285", "z": 3020 },
+    { "p": "Lua/System/ScriptCore.enc", "s": 5659, "h": "7f57dd728e9c6811be1396145bc8e7075439048a1c17f64888b8371b094d14b7", "z": 3396 },
     { "p": "Lua/System/ScriptDefines.enc", "s": 2228, "h": "9222def07bbc682781f2834db60d563846e04a99a0512446d0560082bce88f72", "z": 1988 },
+    { "p": "Lua/WebWindowToggle.enc", "s": 991, "h": "4fb424ec27e05764af0e7cd9dab37a4173cf06fff5b7cc26c31bfa330a3c93dc", "z": 992 },
     { "p": "Lua/WindowName.enc", "s": 1009, "h": "5ea0a95bb1f0bc8f7289ec60c7a98a42905386702c763f772e728c0eca7b76c4", "z": 1011 },
-    { "p": "Mu.Info", "s": 323125, "h": "4119060264c7a28b2a66277ad17c9cc336c704856065cc3a3b357f2f2055859c", "z": 72002 }
+    { "p": "Mu.Info", "s": 323261, "h": "f8605498ce316a605a42a10cbe416967b3bdf9fe107f9496ea06e7b36f6497d0", "z": 72041 }
   ],
   "deleted": []
 }
