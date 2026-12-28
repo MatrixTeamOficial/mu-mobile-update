@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "revision": 21,
-  "date": "2026-12-28 18:23:30",
+  "revision": 22,
+  "date": "2026-12-28 18:25:58",
   "apk": { "versionCode": 6799, "path": "apk/6799.apk", "size": 25380509, "sha256": "051567e7330bfdc607569c180b11462fa21e3b76ed59978772c991982dcf2141" },
   "files": [
     { "p": "Data/Custom/Bow/BowDemon.bmd", "s": 94250, "h": "df977ad3160d1d60592ae0844661178389a7f8b391fe9bd947a10aea30cfabfa", "z": 52719 },
@@ -15319,9 +15319,9 @@
     { "p": "Data/World9/TileWood01.OZJ", "s": 36888, "h": "0d03162e61d33def3196423d75e60fafc236abeb5a5ba1b2b9aee433a087ed80", "z": 36142 },
     { "p": "Lua/System/ScriptCore.enc", "s": 5862, "h": "ca62c3c919e97e9dd5278030e77fd7db0f1fd6c7d158c0abd2a10895f2ecaf9f", "z": 3458 },
     { "p": "Lua/System/ScriptDefines.enc", "s": 2228, "h": "9222def07bbc682781f2834db60d563846e04a99a0512446d0560082bce88f72", "z": 1988 },
-    { "p": "Lua/WebWindowToggle.enc", "s": 1969, "h": "a61227b26cf90db4b53660fa121557c47e7a87e8afc83bbe785a6e603d232e94", "z": 1762 },
+    { "p": "Lua/WebWindowToggle.enc", "s": 1963, "h": "b3e597ec3b3710290f106b6a47775218d63c591c216d03b240738878ae54cbca", "z": 1762 },
     { "p": "Lua/WindowName.enc", "s": 1009, "h": "5ea0a95bb1f0bc8f7289ec60c7a98a42905386702c763f772e728c0eca7b76c4", "z": 1011 },
-    { "p": "Mu.Info", "s": 323261, "h": "ebc5ed30903e5ed9c4aa2054271de889f8ea1e10b7274cfd4ec70a370b9e5d34", "z": 72043 }
+    { "p": "Mu.Info", "s": 323261, "h": "5dc1afc397ca751df11c650f91e2d09d6eef02f3001a80d8266b6c53b57c9344", "z": 72042 }
   ],
   "deleted": []
 }
